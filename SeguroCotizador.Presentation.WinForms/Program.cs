@@ -11,7 +11,7 @@ internal static class Program
     [STAThread]
     static void Main()
     {
-        ApplicationConfiguration.Initialize();
+        System.Windows.Forms.ApplicationConfiguration.Initialize();
 
         var repo = new QuoteRepository("Server=.;Database=SegurosDB;Trusted_Connection=True;TrustServerCertificate=True;");
         var service = new QuoteService(repo);
@@ -52,6 +52,6 @@ internal static class Program
 
         form.Controls.Add(button);
         form.Controls.Add(output);
-        Application.Run(form);
+        System.Windows.Forms.Application.Run(form);
     }
 }
